@@ -1,116 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AppVerse — iOS Experience for Android</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#05060a">
+  <meta name="description" content="AppVerse menghadirkan pengalaman App Store ala iOS di Android melalui antarmuka Liquid Glass dan katalog aplikasi terkurasi.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AppVerse — iOS Experience for Android">
+  <meta property="og:description" content="Antarmuka Liquid Glass, katalog aplikasi terkurasi, dan pengalaman menjelajah aplikasi yang mulus di Android.">
+  <title>AppVerse — iOS Experience for Android</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%23b026ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2' y='2' width='60' height='60' rx='18' fill='%23101420' stroke='%23ffffff' stroke-opacity='.3'/%3E%3Cpath d='M17 47 29 15q3-7 6 0l12 32h-9l-6-17-6 17z' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="AppVerse, kembali ke atas">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 37 20.4 9.8c1.5-3.2 5.7-3.2 7.2 0L40 37h-9.1l-6.9-16.2L17.1 37z"/><path class="mark-cut" d="m19.2 30.5 4.8-11 4.8 11z"/></svg></span>
+      <span>AppVerse</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="#about">Tentang</a><a href="#features">Fitur</a><a href="#preview">Pratinjau</a><a href="#roadmap">Rilis</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/6283894942821" target="_blank" rel="noopener noreferrer">Hubungi Admin <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </header>
 
-<div class="bg-glow"></div>
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> INDEPENDENT ANDROID PROJECT</div>
+        <h1>AppVerse<span class="period">.</span></h1>
+        <p class="hero-tagline">iOS Experience <span>for Android</span></p>
+        <p class="hero-description">Pengalaman menjelajah aplikasi dengan antarmuka Liquid Glass, katalog terkurasi, dan navigasi yang terasa alami.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#features">Jelajahi Fitur <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="button button-glass" href="https://wa.me/6283894942821" target="_blank" rel="noopener noreferrer">Hubungi Admin</a></div>
+        <div class="hero-meta"><span><b></b> Dibangun untuk Android</span><span>Liquid Glass Interface</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Ilustrasi antarmuka AppVerse">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="app-window glass-panel">
+          <div class="window-top"><span class="window-brand"><span class="mini-mark">A</span> AppVerse</span><span class="window-dots"><i></i><i></i><i></i></span></div>
+          <div class="window-heading"><span>Discover</span><span class="avatar">A</span></div>
+          <div class="featured-tile"><div class="tile-glow"></div><span class="tile-kicker">FEATURED APP</span><div class="app-icon roblox-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m17 8 39 9-9 39-39-9z"/><path d="m27 26 12 3-3 12-12-3z"/></svg></div><strong>Explore something new.</strong><small>Discover apps made for your day.</small></div>
+          <div class="window-list"><div class="window-row"><span class="fake-icon blue">F</span><span><b>File Manager</b><small>Tools & Utilities</small></span><em>GET</em></div><div class="window-row"><span class="fake-icon cyan">W</span><span><b>WhatsApp</b><small>Social & Communication</small></span><em>GET</em></div></div>
+          <div class="window-tabs"><span class="selected"><svg viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></span><span><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.8L6 21z"/></svg></span></div>
+        </div>
+        <div class="floating-chip chip-top"><span class="chip-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z"/></svg></span><span><b>Liquid Glass UI</b><small>Detail in every layer</small></span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-check">✓</span><span><b>Curated Catalog</b><small>Discover your next app</small></span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
 
-<!-- HERO -->
-<header class="hero">
-  <div class="logo-box">A</div>
-  <h1>AppVerse</h1>
-  <p class="tagline">iOS Experience for Android</p>
-  <p class="sub">Liquid Glass UI • App Catalog • Secure Download</p>
-  <div class="hero-actions">
-    <a href="#fitur" class="btn">Jelajahi Fitur</a>
-    <a href="https://wa.me/6281234567890" class="btn-outline" target="_blank">Hubungi Developer</a>
-  </div>
-</header>
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading reveal"><span class="eyebrow">01 / ABOUT APPVERSE</span><h2>Pengalaman yang terasa<br><span class="gradient-text">lebih dekat dengan iOS.</span></h2></div>
+      <div class="about-grid"><p class="about-lead reveal">AppVerse adalah proyek independen yang dirancang untuk menghadirkan pengalaman App Store ala iOS ke perangkat Android.</p><div class="about-body reveal"><p>Fokus utama kami adalah antarmuka Liquid Glass, navigasi yang mulus, dan katalog aplikasi yang terkurasi. Setiap elemen dibangun dengan perhatian pada detail—mulai dari tipografi, transisi, hingga tata letak.</p><p>AppVerse menggabungkan estetika yang bersih dengan cara menjelajah aplikasi yang praktis. Hasilnya adalah pengalaman yang terasa premium, ringan, dan konsisten di berbagai ukuran layar.</p></div></div>
+    </section>
 
-<!-- ABOUT -->
-<section class="about">
-  <h2>Tentang AppVerse</h2>
-  <p>
-    AppVerse adalah proyek independen yang dirancang untuk menghadirkan pengalaman
-    App Store ala iOS ke perangkat Android. Fokus utama kami adalah antarmuka Liquid Glass,
-    navigasi yang mulus, dan katalog aplikasi yang terkurasi.
-  </p>
-  <p>
-    Setiap elemen dibangun dengan perhatian pada detail—mulai dari tipografi, transisi,
-    hingga tata letak—agar terasa premium, ringan, dan konsisten di berbagai perangkat.
-  </p>
-</section>
+    <section class="section-wrap" id="features">
+      <div class="section-heading centered reveal"><span class="eyebrow">02 / CAPABILITIES</span><h2>Dirancang dengan <span class="gradient-text">tujuan yang jelas.</span></h2><p>Fondasi pengalaman AppVerse, dari tampilan hingga cara menemukan aplikasi.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card glass-panel reveal"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3 14.4 9.6 21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z"/></svg></span><h3>Liquid Glass UI</h3><p>Permukaan transparan, blur berlapis, dan sorotan cahaya yang membentuk kedalaman visual.</p><span class="card-index">01</span></article>
+        <article class="feature-card glass-panel reveal"><span class="feature-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></span><h3>App Catalog</h3><p>Jelajahi Discover, Categories, Search, dan Saved dalam satu alur navigasi yang konsisten.</p><span class="card-index">02</span></article>
+        <article class="feature-card glass-panel reveal"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6z"/><path d="m8.5 12 2.3 2.3 4.8-5"/></svg></span><h3>Secure Download</h3><p>Tautan unduhan diarahkan ke sumber resmi developer atau penyedia distribusi yang dicantumkan.</p><span class="card-index">03</span></article>
+        <article class="feature-card glass-panel reveal"><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 16.5A8.5 8.5 0 1 1 20 16"/><path d="M12 12 17 7M7 20h10"/></svg></span><h3>Fast & Lightweight</h3><p>Tanpa iklan di antarmuka AppVerse, responsif di layar ponsel, dan mengutamakan transisi yang ringan.</p><span class="card-index">04</span></article>
+      </div>
+    </section>
 
-<!-- FEATURES -->
-<section id="fitur" class="features">
-  <h2>Fitur Utama</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Liquid Glass UI</h3>
-      <p>Antarmuka transparan dengan blur, glow, dan refraksi halus khas iOS.</p>
-    </div>
-    <div class="card">
-      <h3>App Catalog</h3>
-      <p>Discover, Categories, Search, dan Saved dalam satu pengalaman yang rapi.</p>
-    </div>
-    <div class="card">
-      <h3>Secure Download</h3>
-      <p>Tautan langsung ke sumber resmi pengembang, tanpa perantara.</p>
-    </div>
-    <div class="card">
-      <h3>Fast & Lightweight</h3>
-      <p>Ringan, tanpa iklan, dan responsif di perangkat Android modern.</p>
-    </div>
-  </div>
-</section>
+    <section class="section-wrap preview-section" id="preview">
+      <div class="section-heading reveal"><span class="eyebrow">03 / APP PREVIEW</span><h2>Detail kecil.<br><span class="gradient-text">Pengalaman menyeluruh.</span></h2><p>Empat bagian utama yang membentuk perjalanan menjelajah AppVerse.</p></div>
+      <div class="preview-track" aria-label="Pratinjau antarmuka AppVerse" tabindex="0">
+        <article class="preview-card reveal"><div class="phone-frame"><div class="phone-island"></div><div class="phone-head"><b>Discover</b><span>G</span></div><div class="phone-feature"><small>EXPLORE THE WORLD</small><strong>Discover apps<br>you'll love.</strong><div class="mock-app-logo">A</div></div><div class="mock-row"><i class="mock-icon m-blue"></i><span><b>File Manager</b><small>Tools & Utilities</small></span><em>GET</em></div><div class="mock-row"><i class="mock-icon m-green"></i><span><b>WhatsApp</b><small>Social & Chat</small></span><em>GET</em></div><div class="mock-nav"><b><svg viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z"/></svg></b><b><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></b><b><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></b><b><svg viewBox="0 0 24 24"><path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.8L6 21z"/></svg></b></div></div><h3>Discover</h3><p>Temukan aplikasi pilihan.</p></article>
+        <article class="preview-card reveal"><div class="phone-frame"><div class="phone-island"></div><div class="phone-head"><b>Categories</b><span>G</span></div><div class="mock-title">Explore by category</div><div class="category-mock"><i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></i><b>Productivity</b><small>Tools for your day</small></div><div class="category-mock violet"><i><svg viewBox="0 0 24 24"><path d="m12 2 9 10-9 10L3 12z"/></svg></i><b>Entertainment</b><small>Watch, listen, play</small></div><div class="category-mock teal"><i><svg viewBox="0 0 24 24"><path d="M8 8V5a3 3 0 1 0-3 3h14a3 3 0 1 0-3-3v14a3 3 0 1 0 3-3H5a3 3 0 1 0 3 3z"/></svg></i><b>Utilities</b><small>Make it work better</small></div><div class="mock-nav"><b><svg viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z"/></svg></b><b><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></b><b><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></b><b><svg viewBox="0 0 24 24"><path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.8L6 21z"/></svg></b></div></div><h3>Categories</h3><p>Jelajah berdasarkan kategori.</p></article>
+        <article class="preview-card reveal"><div class="phone-frame"><div class="phone-island"></div><div class="phone-head"><b>App Details</b><span>G</span></div><div class="detail-mock"><div class="detail-icon">W</div><b>WhatsApp Messenger</b><small>WhatsApp Inc.</small><span class="get-pill">GET</span></div><div class="stats-mock"><span><b>4.3</b><small>RATING</small></span><span><b>114 MB</b><small>SIZE</small></span></div><div class="mock-title">About this app</div><p class="detail-lines">Aplikasi komunikasi untuk tetap terhubung dengan orang terdekat.</p><div class="mock-nav"><b><svg viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z"/></svg></b><b><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></b><b><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></b><b><svg viewBox="0 0 24 24"><path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.8L6 21z"/></svg></b></div></div><h3>App Detail</h3><p>Informasi aplikasi lebih jelas.</p></article>
+        <article class="preview-card reveal"><div class="phone-frame"><div class="phone-island"></div><div class="phone-head"><b>Search</b><span>G</span></div><div class="search-mock"><i></i><span>Search apps</span></div><div class="mock-title">Popular searches</div><div class="search-tag">Photo editor <b><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></b></div><div class="search-tag">Music player <b><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></b></div><div class="search-tag">File manager <b><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></b></div><div class="search-tag">Productivity <b><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></b></div><div class="mock-nav"><b><svg viewBox="0 0 24 24"><path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z"/></svg></b><b><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></b><b><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></b><b><svg viewBox="0 0 24 24"><path d="M6 4.8A1.8 1.8 0 0 1 7.8 3h8.4A1.8 1.8 0 0 1 18 4.8V21l-6-3.8L6 21z"/></svg></b></div></div><h3>Search</h3><p>Temukan aplikasi dengan cepat.</p></article>
+      </div>
+      <p class="preview-caption">Tampilan asli AppVerse dengan Liquid Glass UI.</p>
+    </section>
 
-<!-- SCREENSHOTS -->
-<section class="screenshots">
-  <h2>Tampilan Aplikasi</h2>
-  <div class="shots">
-    <div class="shot">Discover</div>
-    <div class="shot">Categories</div>
-    <div class="shot">Detail</div>
-    <div class="shot">Search</div>
-  </div>
-  <p class="note">Tampilan asli AppVerse dengan Liquid Glass UI.</p>
-</section>
+    <section class="section-wrap roadmap-section" id="roadmap">
+      <div class="section-heading centered reveal"><span class="eyebrow">04 / RELEASE HISTORY</span><h2>Dibangun secara <span class="gradient-text">bertahap.</span></h2><p>Perjalanan pengembangan AppVerse dari rilis awal hingga penyempurnaan pengalaman.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="timeline-node"></span><span class="version">VERSION 1.0</span><div class="timeline-card glass-panel"><h3>Rilis awal</h3><p>Fondasi Discover, Categories, Search, dan Saved sebagai inti pengalaman katalog.</p><span class="timeline-state">FOUNDATION RELEASE</span></div></article>
+        <article class="timeline-item reveal"><span class="timeline-node"></span><span class="version">VERSION 1.1</span><div class="timeline-card glass-panel"><h3>Performa & stabilitas</h3><p>Optimasi navigasi, pemuatan katalog, dan konsistensi interaksi di berbagai perangkat.</p><span class="timeline-state">PERFORMANCE</span></div></article>
+        <article class="timeline-item reveal"><span class="timeline-node"></span><span class="version">VERSION 1.2</span><div class="timeline-card glass-panel"><h3>Tema terang & gelap</h3><p>Penyempurnaan sistem warna agar tampilan tetap nyaman dalam kondisi pencahayaan berbeda.</p><span class="timeline-state">VISUAL SYSTEM</span></div></article>
+        <article class="timeline-item reveal"><span class="timeline-node"></span><span class="version">VERSION 1.3</span><div class="timeline-card glass-panel"><h3>Keamanan & tautan unduhan</h3><p>Peningkatan kejelasan sumber aplikasi dan penataan alur menuju tautan unduhan.</p><span class="timeline-state">TRUST & DOWNLOAD</span></div></article>
+      </div>
+    </section>
 
-<!-- ROADMAP -->
-<section class="roadmap">
-  <h2>Roadmap</h2>
-  <div class="timeline">
-    <div class="item"><span>v1.0</span><p>Rilis awal: Discover, Categories, Search, Saved.</p></div>
-    <div class="item"><span>v1.1</span><p>Optimasi performa & stabilitas.</p></div>
-    <div class="item"><span>v1.2</span><p>Dukungan tema terang/gelap penuh.</p></div>
-    <div class="item"><span>v1.3</span><p>Peningkatan keamanan & tautan unduhan.</p></div>
-  </div>
-</section>
+    <section class="section-wrap philosophy-section">
+      <div class="section-heading reveal"><span class="eyebrow">05 / OUR PHILOSOPHY</span><h2>Tiga prinsip.<br><span class="gradient-text">Satu pengalaman.</span></h2></div>
+      <div class="philosophy-grid"><article class="philosophy-card glass-panel reveal"><span>01</span><h3>Simplicity</h3><p>Antarmuka bersih yang mudah dipahami, dengan setiap elemen memiliki tujuan.</p></article><article class="philosophy-card glass-panel reveal"><span>02</span><h3>Consistency</h3><p>Bahasa desain seragam yang menjaga pengalaman tetap akrab di setiap halaman.</p></article><article class="philosophy-card glass-panel reveal"><span>03</span><h3>Performance</h3><p>Transisi mulus dan animasi ringan untuk interaksi yang terasa responsif.</p></article></div>
+    </section>
 
-<!-- PHILOSOPHY -->
-<section class="philosophy">
-  <h2>Prinsip Pengembangan</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Simplicity</h3>
-      <p>Antarmuka yang bersih dan mudah dipahami tanpa mengorbankan fungsi.</p>
-    </div>
-    <div class="card">
-      <h3>Consistency</h3>
-      <p>Bahasa desain yang seragam di seluruh halaman dan interaksi.</p>
-    </div>
-    <div class="card">
-      <h3>Performance</h3>
-      <p>Transisi halus dan animasi ringan agar terasa native.</p>
-    </div>
-  </div>
-</section>
+    <section class="section-wrap contact-section" id="contact">
+      <div class="contact-panel glass-panel reveal"><div class="contact-glow"></div><span class="eyebrow">06 / CONTACT & COMMUNITY</span><h2>Terhubung dengan<br><span class="gradient-text">AppVerse.</span></h2><p>Untuk informasi, pertanyaan, dan percakapan komunitas, hubungi admin melalui WhatsApp.</p><div class="contact-actions"><a class="button button-primary" href="https://wa.me/6283894942821" target="_blank" rel="noopener noreferrer">Chat Admin <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="button button-glass" href="https://wa.me/6283894942821?text=Halo%20Admin%20AppVerse%2C%20saya%20ingin%20bergabung%20di%20komunitas." target="_blank" rel="noopener noreferrer">Gabung Komunitas</a></div><div class="contact-number"><span>WHATSAPP ADMIN</span><strong>0838-9494-2821</strong></div></div>
+    </section>
+  </main>
 
-<!-- CONTACT -->
-<section class="contact">
-  <h2>Komunitas & Kontak</h2>
-  <p>Untuk diskusi, masukan, atau informasi rilis terbaru, silakan bergabung di komunitas resmi:</p>
-  <div class="hero-actions">
-    <a href="https://chat.whatsapp.com/LINK_GRUP" class="btn-outline" target="_blank">Grup WhatsApp</a>
-    <a href="https://wa.me/6281234567890" class="btn" target="_blank">Chat Developer</a>
-  </div>
-  <p class="small">Independent Developer • © 2025 AppVerse</p>
-</section>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 37 20.4 9.8c1.5-3.2 5.7-3.2 7.2 0L40 37h-9.1l-6.9-16.2L17.1 37z"/></svg></span><span>AppVerse</span></a><p>Independent Developer <i></i> © 2025 AppVerse</p><a href="https://wa.me/6283894942821" target="_blank" rel="noopener noreferrer">Admin: 0838-9494-2821</a></footer>
 
+  <script>
+    (function () {
+      const items = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+        items.forEach(item => observer.observe(item));
+      } else {
+        items.forEach(item => item.classList.add('is-visible'));
+      }
+      document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', event => {
+          const target = document.querySelector(link.getAttribute('href'));
+          if (target) {
+            event.preventDefault();
+            target.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+            history.replaceState(null, '', link.getAttribute('href'));
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 <meta property="og:title" content="AppVerse — iOS Experience for Android">
 <meta property="og:description" content="Liquid Glass UI • App Catalog • Secure Download">
 <meta property="og:url" content="https://appverse.netlify.app">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%23b026ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M32 10 14 54h9l3-8h12l3 8h9L32 10Zm0 17 4 10h-8l4-10Z' fill='%2305060a'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="shots/icon.png">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -22,8 +22,9 @@
 <div class="fab mark glass" aria-hidden="true"><b>A</b></div>
 
 <header class="hero" id="beranda">
-  <div class="logo" role="img" aria-label="Logo AppVerse">
+  <div class="logo" role="img" aria-label="Logo AppVerse" style="position:relative;overflow:hidden">
     <svg viewBox="0 0 64 64" fill="none"><path d="M32 8 12 56h11l4-10h10l4 10h11L32 8Zm0 20 4 10h-8l4-10Z" fill="#05060a" fill-opacity=".86"/><path d="M32 8 12 56h6L32 20" fill="#fff" fill-opacity=".35"/></svg>
+    <img src="shots/icon.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" onerror="this.remove()">
   </div>
   <h1>AppVerse</h1>
   <p class="tagline">iOS Experience for Android</p>
@@ -33,7 +34,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>Install AppVerse
     </a>
     <a class="btn btn-ghost glass" data-href="whatsappUrl" href="#" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.800 7L4 20l1.100-4.900A8 8 0 1 1 21 12Z"/></svg>Hubungi Admin
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.9A8 8 0 1 1 21 12Z"/></svg>Hubungi Admin
     </a>
   </div>
   <span class="cue">Geser ke bawah untuk selengkapnya</span>
@@ -57,7 +58,6 @@
     <small>Tautan</small>
     <a data-href="whatsappUrl" href="#" rel="noopener">Admin<span data-text="adminDisplay">0838-9494-2821</span></a>
     <a data-href="siteUrl" href="https://appverse.netlify.app">Website<span>appverse.netlify.app</span></a>
-    <a data-href="channelUrl" href="#" rel="noopener" target="_blank">Saluran WhatsApp<span>Info &amp; update terbaru</span></a>
   </div>
   <a class="btn btn-primary" data-href="downloadUrl" href="#" rel="noopener">Install AppVerse</a>
 </aside>
@@ -89,10 +89,10 @@
     <h2>Tampilan aplikasi</h2>
     <p>Geser untuk melihat empat layar utama.</p>
     <div class="shots" tabindex="0" aria-label="Tangkapan layar AppVerse">
-      <figure class="shot"><div class="frame"><img src="shots/discover.png" alt="Layar Discover AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Discover</figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="shots/categories.png" alt="Layar Kategori AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Kategori</figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="shots/detail.png" alt="Halaman detail aplikasi di AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Detail aplikasi</figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="shots/search.png" alt="Layar pencarian AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Pencarian</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="shots/discover.jpg" alt="Layar Discover AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Discover</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="shots/kategori.jpg" alt="Layar Kategori AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Kategori</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="shots/detailapp.jpg" alt="Halaman detail aplikasi di AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Detail aplikasi</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="shots/search.jpg" alt="Layar pencarian AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Pencarian</figcaption></figure>
     </div>
   </section>
 
@@ -110,7 +110,7 @@
     <div class="contact glass">
       <h2>Kontak &amp; Komunitas</h2>
       <p>Pertanyaan, saran aplikasi, atau kerja sama? Semua diskusi dan komunitas berlangsung lewat WhatsApp admin AppVerse.</p>
-      <div class="cta"><a class="btn btn-primary" data-href="whatsappUrl" href="#" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Chat admin di WhatsApp</a><a class="btn btn-ghost glass" data-href="channelUrl" href="#" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>Saluran WhatsApp</a></div>
+      <div class="cta"><a class="btn btn-primary" data-href="whatsappUrl" href="#" rel="noopener">Chat admin di WhatsApp</a></div>
     </div>
   </section>
 </main>

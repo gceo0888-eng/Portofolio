@@ -1,385 +1,124 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#05060a" />
-  <title>AppVerse — iOS Experience for Android</title>
-  <meta name="description" content="AppVerse menghadirkan pengalaman katalog aplikasi bergaya iOS App Store pada perangkat Android. Antarmuka Liquid Glass, katalog rapi, dan navigasi yang mulus." />
-  <meta name="keywords" content="AppVerse, katalog aplikasi Android, iOS experience, Liquid Glass, App Store Android" />
-  <meta name="author" content="AppVerse" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="AppVerse — iOS Experience for Android" />
-  <meta property="og:description" content="Katalog aplikasi Android dengan pengalaman bergaya iOS App Store." />
-  <meta property="og:image" content="assets/icon.png" />
-  <meta property="og:url" content="https://appverse.netlify.app" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AppVerse — iOS Experience for Android" />
-  <meta name="twitter:description" content="Katalog aplikasi Android dengan pengalaman bergaya iOS App Store." />
-  <meta name="twitter:image" content="assets/icon.png" />
-
-  <!-- Inline SVG Favicon (monogram A) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300e5ff'/%3E%3Cstop offset='0.5' stop-color='%23b026ff'/%3E%3Cstop offset='1' stop-color='%23ff2e88'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2305060a'/%3E%3Cpath d='M32 12 L52 52 H42 L38.5 44 H25.5 L22 52 H12 Z M32 24 L27.5 38 H36.5 Z' fill='url(%23g)'/%3E%3C/svg%3E" />
-
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AppVerse — iOS Experience for Android</title>
+<meta name="description" content="AppVerse menghadirkan pengalaman App Store ala iOS ke Android: antarmuka Liquid Glass, katalog terkurasi, dan unduhan aman.">
+<meta name="theme-color" content="#05060a">
+<meta property="og:title" content="AppVerse — iOS Experience for Android">
+<meta property="og:description" content="Liquid Glass UI • App Catalog • Secure Download">
+<meta property="og:url" content="https://appverse.netlify.app">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop stop-color='%2300e5ff'/%3E%3Cstop offset='1' stop-color='%23b026ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M32 10 14 54h9l3-8h12l3 8h9L32 10Zm0 17 4 10h-8l4-10Z' fill='%2305060a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+<div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
 
-  <!-- Animated Aurora Background -->
-  <div class="aurora" aria-hidden="true">
-    <span class="aurora-blob a1"></span>
-    <span class="aurora-blob a2"></span>
-    <span class="aurora-blob a3"></span>
+<button class="fab glass" id="menuBtn" aria-label="Buka menu" aria-controls="drawer" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<div class="fab mark glass" aria-hidden="true"><b>A</b></div>
+
+<header class="hero" id="beranda">
+  <div class="logo" role="img" aria-label="Logo AppVerse">
+    <svg viewBox="0 0 64 64" fill="none"><path d="M32 8 12 56h11l4-10h10l4 10h11L32 8Zm0 20 4 10h-8l4-10Z" fill="#05060a" fill-opacity=".86"/><path d="M32 8 12 56h6L32 20" fill="#fff" fill-opacity=".35"/></svg>
   </div>
-
-  <!-- Floating Orbs -->
-  <div class="orbs" aria-hidden="true">
-    <span class="orb o1"></span>
-    <span class="orb o2"></span>
-    <span class="orb o3"></span>
+  <h1>AppVerse</h1>
+  <p class="tagline">iOS Experience for Android</p>
+  <p class="sub">Liquid Glass UI • App Catalog • Secure Download</p>
+  <div class="cta">
+    <a class="btn btn-primary" data-href="downloadUrl" href="#" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>Install AppVerse
+    </a>
+    <a class="btn btn-ghost glass" data-href="whatsappUrl" href="#" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.800 7L4 20l1.100-4.900A8 8 0 1 1 21 12Z"/></svg>Hubungi Admin
+    </a>
   </div>
+  <span class="cue">Geser ke bawah untuk selengkapnya</span>
+</header>
 
-  <!-- Top Navigation -->
-  <header class="nav-wrap">
-    <nav class="glass nav" aria-label="Navigasi utama">
-      <button class="icon-btn hamburger" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
-        </svg>
-      </button>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer glass" id="drawer" role="dialog" aria-modal="true" aria-label="Menu navigasi">
+  <div class="dhead"><b>AppVerse</b>
+    <button class="x" id="closeBtn" aria-label="Tutup menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  </div>
+  <nav class="dgroup" aria-label="Navigasi halaman">
+    <small>Jelajahi</small>
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#fitur">Fitur</a>
+    <a href="#tampilan">Tampilan</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#kontak">Kontak &amp; Komunitas</a>
+  </nav>
+  <div class="dgroup">
+    <small>Tautan</small>
+    <a data-href="whatsappUrl" href="#" rel="noopener">Admin<span data-text="adminDisplay">0838-9494-2821</span></a>
+    <a data-href="siteUrl" href="https://appverse.netlify.app">Website<span>appverse.netlify.app</span></a>
+  </div>
+  <a class="btn btn-primary" data-href="downloadUrl" href="#" rel="noopener">Install AppVerse</a>
+</aside>
 
-      <a href="#home" class="brand" aria-label="AppVerse Beranda">
-        <img src="assets/icon.png" alt="" width="28" height="28" onerror="this.style.display='none'" />
-        <span>AppVerse</span>
-      </a>
-
-      <div class="nav-links" role="menubar">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#features">Features</a>
-        <a href="#preview">Preview</a>
-        <a href="#philosophy">Philosophy</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <!-- Left Drawer -->
-  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
-  <aside class="glass drawer" id="drawer" aria-hidden="true" aria-label="Menu navigasi">
-    <div class="drawer-head">
-      <img src="assets/icon.png" alt="" width="32" height="32" onerror="this.style.display='none'" />
-      <span>AppVerse</span>
-      <button class="icon-btn drawer-close" id="drawerClose" aria-label="Tutup menu">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="5" y1="5" x2="19" y2="19"/>
-          <line x1="19" y1="5" x2="5" y2="19"/>
-        </svg>
-      </button>
+<main>
+  <section class="sec rv" id="tentang">
+    <h2>Pengalaman App Store, dirancang untuk Android.</h2>
+    <p>AppVerse adalah proyek independen yang dirancang untuk menghadirkan pengalaman App Store ala iOS ke perangkat Android. Fokus utama kami adalah antarmuka Liquid Glass, navigasi yang mulus, dan katalog aplikasi yang terkurasi.</p>
+    <p>Setiap elemen dibangun dengan perhatian pada detail, mulai dari tipografi, transisi, hingga tata letak, agar terasa premium, ringan, dan konsisten di berbagai perangkat.</p>
+    <h3 class="sub-h">Filosofi</h3>
+    <div class="grid g3">
+      <div class="card glass plain"><h3>Simplicity</h3><p>Satu tindakan utama di setiap layar, sisanya menyingkir.</p></div>
+      <div class="card glass plain"><h3>Consistency</h3><p>Pola yang sama di Discover, Kategori, Pencarian, dan Saved.</p></div>
+      <div class="card glass plain"><h3>Performance</h3><p>Dibangun ringan dan presisi, tetap mulus di ponsel kelas menengah.</p></div>
     </div>
-    <ul class="drawer-list">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#features">Features</a></li>
-      <li><a href="#preview">Preview</a></li>
-      <li><a href="#release">Release History</a></li>
-      <li><a href="#philosophy">Philosophy</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </aside>
+  </section>
 
-  <main>
-    <!-- HERO -->
-    <section id="home" class="hero section">
-      <div class="hero-inner reveal">
-        <div class="hero-logo glass">
-          <img src="assets/icon.png" alt="Logo AppVerse" width="72" height="72" onerror="this.style.display='none'" />
-        </div>
-        <h1 class="hero-title">AppVerse</h1>
-        <p class="hero-tagline">iOS Experience for Android</p>
-        <p class="hero-desc">
-          Katalog aplikasi Android yang menghadirkan pengalaman bergaya iOS App Store —
-          antarmuka Liquid Glass, katalog tertata, dan navigasi yang mulus.
-        </p>
-        <div class="hero-actions">
-          <a href="#preview" class="btn btn-primary">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            Jelajahi AppVerse
-          </a>
-          <a href="#contact" class="btn btn-ghost">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Hubungi Developer
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow">About</span>
-          <h2>Tentang AppVerse</h2>
-          <p class="lede">
-            AppVerse adalah proyek independen yang menghadirkan pengalaman App Store ala iOS ke perangkat Android.
-          </p>
-        </header>
-
-        <div class="about-grid">
-          <article class="glass card reveal">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
-            </div>
-            <h3>Liquid Glass Interface</h3>
-            <p>Permukaan kaca transparan dengan blur halus, refleksi lembut, dan kedalaman visual yang terasa premium di setiap layar.</p>
-          </article>
-          <article class="glass card reveal">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-            </div>
-            <h3>Katalog Aplikasi</h3>
-            <p>Struktur kategori rapi, pencarian cepat, dan halaman detail yang informatif untuk menemukan aplikasi yang tepat.</p>
-          </article>
-          <article class="glass card reveal">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-            </div>
-            <h3>Navigasi Mulus</h3>
-            <p>Transisi antar halaman yang halus dengan ritme konsisten sehingga setiap interaksi terasa alami.</p>
-          </article>
-          <article class="glass card reveal">
-            <div class="card-icon">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 1 16 0"/><path d="M4 12v4a2 2 0 0 0 2 2h1v-6H6a2 2 0 0 0-2 2z"/><path d="M20 12v4a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2z"/></svg>
-            </div>
-            <h3>Pengalaman Konsisten</h3>
-            <p>Bahasa visual, tipografi, dan spacing dijaga seragam di seluruh bagian agar terasa satu kesatuan.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURES -->
-    <section id="features" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow">Features</span>
-          <h2>Fitur Utama</h2>
-          <p class="lede">Empat pilar pengalaman yang membentuk AppVerse.</p>
-        </header>
-
-        <div class="features-grid">
-          <article class="glass feature reveal">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg>
-            </div>
-            <h3>Liquid Glass UI</h3>
-            <p>Permukaan kaca dengan blur 24px, saturasi 180%, dan refleksi halus untuk kesan premium.</p>
-          </article>
-          <article class="glass feature reveal">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
-            </div>
-            <h3>App Catalog</h3>
-            <p>Katalog tersusun per kategori dengan halaman detail aplikasi yang informatif.</p>
-          </article>
-          <article class="glass feature reveal">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg>
-            </div>
-            <h3>Secure Download</h3>
-            <p>Tautan unduhan terkelola melalui kanal resmi sehingga integritas berkas terjaga.</p>
-          </article>
-          <article class="glass feature reveal">
-            <div class="feature-icon">
-              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-            </div>
-            <h3>Fast &amp; Lightweight</h3>
-            <p>Antarmuka ringan tanpa beban berlebih agar respons tetap cepat di berbagai perangkat.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- APP PREVIEW -->
-    <section id="preview" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow">Preview</span>
-          <h2>Tampilan Aplikasi</h2>
-          <p class="lede">Empat layar utama AppVerse dalam balutan Liquid Glass.</p>
-        </header>
-      </div>
-
-      <div class="carousel-wrap">
-        <div class="carousel" id="previewCarousel" tabindex="0" aria-label="Galeri tangkapan layar">
-          <figure class="phone glass reveal">
-            <div class="phone-screen">
-              <img src="assets/dicover.jpg" alt="Layar Discover AppVerse" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')" />
-              <span class="fallback-label">Discover</span>
-            </div>
-            <figcaption>Discover</figcaption>
-          </figure>
-
-          <figure class="phone glass reveal">
-            <div class="phone-screen">
-              <img src="assets/kategori.jpg" alt="Layar Categories AppVerse" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')" />
-              <span class="fallback-label">Categories</span>
-            </div>
-            <figcaption>Categories</figcaption>
-          </figure>
-
-          <figure class="phone glass reveal">
-            <div class="phone-screen">
-              <img src="assets/search.jpg" alt="Layar Search AppVerse" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')" />
-              <span class="fallback-label">Search</span>
-            </div>
-            <figcaption>Search</figcaption>
-          </figure>
-
-          <figure class="phone glass reveal">
-            <div class="phone-screen">
-              <img src="assets/detailapp.jpg" alt="Layar Detail App AppVerse" loading="lazy" onerror="this.parentElement.classList.add('img-fallback')" />
-              <span class="fallback-label">Detail App</span>
-            </div>
-            <figcaption>Detail App</figcaption>
-          </figure>
-        </div>
-        <p class="carousel-hint">Geser untuk melihat lebih banyak</p>
-      </div>
-    </section>
-
-    <!-- RELEASE HISTORY -->
-    <section id="release" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow">Release History</span>
-          <h2>Riwayat Rilis</h2>
-          <p class="lede">Perkembangan AppVerse dari rilis awal hingga penyempurnaan berkelanjutan.</p>
-        </header>
-
-        <ol class="timeline">
-          <li class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div class="glass timeline-card">
-              <span class="timeline-ver">V1.0</span>
-              <h3>Rilis Awal</h3>
-              <p>Versi pertama AppVerse dengan struktur katalog dasar dan antarmuka Liquid Glass awal.</p>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div class="glass timeline-card">
-              <span class="timeline-ver">V1.1</span>
-              <h3>Optimasi Performa dan Stabilitas</h3>
-              <p>Penyempurnaan rendering antarmuka dan stabilitas navigasi antar halaman.</p>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div class="glass timeline-card">
-              <span class="timeline-ver">V1.2</span>
-              <h3>Dukungan Tema Terang dan Gelap</h3>
-              <p>Penambahan mode tema terang dan gelap agar pengalaman menyesuaikan preferensi pengguna.</p>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <span class="timeline-dot"></span>
-            <div class="glass timeline-card">
-              <span class="timeline-ver">V1.3</span>
-              <h3>Peningkatan Keamanan dan Tautan Unduhan</h3>
-              <p>Penyempurnaan pengelolaan tautan unduhan agar lebih tertata dan aman.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- PHILOSOPHY -->
-    <section id="philosophy" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow">Philosophy</span>
-          <h2>Filosofi Kami</h2>
-          <p class="lede">Tiga prinsip yang menjadi dasar setiap keputusan desain AppVerse.</p>
-        </header>
-
-        <div class="philosophy-grid">
-          <article class="glass philo reveal">
-            <span class="philo-num">01</span>
-            <h3>Simplicity</h3>
-            <p>Setiap elemen hadir karena punya alasan. Kami menghilangkan yang tidak perlu agar fokus tetap pada inti pengalaman.</p>
-          </article>
-          <article class="glass philo reveal">
-            <span class="philo-num">02</span>
-            <h3>Consistency</h3>
-            <p>Bahasa visual, tipografi, dan ritme spacing dijaga seragam sehingga antarmuka terasa satu kesatuan yang utuh.</p>
-          </article>
-          <article class="glass philo reveal">
-            <span class="philo-num">03</span>
-            <h3>Performance</h3>
-            <p>Antarmuka ringan dan responsif tanpa beban berlebih. Performa adalah bagian dari pengalaman, bukan tambahan.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow">Contact</span>
-          <h2>Hubungi Kami</h2>
-          <p class="lede">Terhubung dengan developer AppVerse melalui kanal resmi berikut.</p>
-        </header>
-
-        <div class="contact-grid">
-          <article class="glass contact-card reveal">
-            <span class="contact-role">Developer 1 · Developer Utama</span>
-            <p class="contact-phone">0838-9494-2821</p>
-            <a class="btn btn-primary btn-sm" href="https://wa.me/6283894942821" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-              WhatsApp
-            </a>
-          </article>
-
-          <article class="glass contact-card reveal">
-            <span class="contact-role">Developer 2</span>
-            <p class="contact-phone">0889-7517-1626</p>
-            <a class="btn btn-primary btn-sm" href="https://wa.me/6288975171626" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-              WhatsApp
-            </a>
-          </article>
-
-          <article class="glass contact-card contact-wide reveal">
-            <span class="contact-role">Saluran Informasi</span>
-            <p class="contact-info">Ikuti kanal resmi AppVerse untuk informasi rilis dan pembaruan.</p>
-            <a class="btn btn-ghost btn-sm" href="https://whatsapp.com/channel/0029VbEGc0C90x32wOkI2c36" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 1 16 0v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5z"/><path d="M8 10v6M12 10v6M16 10v6"/></svg>
-              Buka Saluran WhatsApp
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/icon.png" alt="" width="24" height="24" onerror="this.style.display='none'" />
-        <span>AppVerse</span>
-      </div>
-      <p class="footer-meta">Independent Developer · © 2025 AppVerse</p>
-      <p class="footer-meta">Developer 1 · Developer 2</p>
+  <section class="sec rv" id="fitur">
+    <h2>Fitur utama</h2>
+    <div class="grid g2">
+      <div class="card glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v6c0 4 3.4 6.8 8 8 4.6-1.2 8-4 8-8V7l-8-4Z"/></svg></div><h3>Liquid Glass UI</h3><p>Permukaan kaca dengan blur dan cahaya aurora yang bergerak pelan. Tersedia tema gelap dan terang.</p></div>
+      <div class="card glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div><h3>App Catalog</h3><p>Katalog terkurasi dengan Discover, kategori, pencarian, dan daftar Saved.</p></div>
+      <div class="card glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Secure Download</h3><p>Tombol pasang membuka halaman unduhan resmi pengembang, sehingga sumber file selalu jelas.</p></div>
+      <div class="card glass"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></div><h3>Fast &amp; Lightweight</h3><p>Ukuran kecil dan animasi hemat daya untuk pengalaman yang mulus.</p></div>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js" defer></script>
+  <section class="sec rv" id="tampilan">
+    <h2>Tampilan aplikasi</h2>
+    <p>Geser untuk melihat empat layar utama.</p>
+    <div class="shots" tabindex="0" aria-label="Tangkapan layar AppVerse">
+      <figure class="shot"><div class="frame"><img src="shots/discover.png" alt="Layar Discover AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Discover</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="shots/categories.png" alt="Layar Kategori AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Kategori</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="shots/detail.png" alt="Halaman detail aplikasi di AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Detail aplikasi</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="shots/search.png" alt="Layar pencarian AppVerse" loading="lazy" onerror="this.remove()"></div><figcaption>Pencarian</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec rv" id="roadmap">
+    <h2>Roadmap</h2>
+    <ol class="line">
+      <li class="done"><b>v1.0</b><em>Rilis</em><p>Discover, kategori, pencarian, Saved, halaman detail, dan tema gelap atau terang.</p></li>
+      <li><b>v1.1</b><em>Berikutnya</em><p>Profil lokal dan berbagi tautan aplikasi dengan satu ketukan.</p></li>
+      <li><b>v1.2</b><em>Direncanakan</em><p>Rekomendasi yang lebih relevan dan koleksi editorial yang diperbarui berkala.</p></li>
+      <li><b>v1.3</b><em>Direncanakan</em><p>Pemberitahuan pembaruan untuk aplikasi yang Anda simpan.</p></li>
+    </ol>
+  </section>
+
+  <section class="sec rv" id="kontak">
+    <div class="contact glass">
+      <h2>Kontak &amp; Komunitas</h2>
+      <p>Pertanyaan, saran aplikasi, atau kerja sama? Semua diskusi dan komunitas berlangsung lewat WhatsApp admin AppVerse.</p>
+      <div class="cta"><a class="btn btn-primary" data-href="whatsappUrl" href="#" rel="noopener">Chat admin di WhatsApp</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  AppVerse Since 2025 • Independent Developer • Admin: <a data-href="whatsappUrl" data-text="adminDisplay" href="#" rel="noopener">0838-9494-2821</a>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

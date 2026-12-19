@@ -4,5 +4,6 @@ window.APPVERSE_CONFIG = {
   whatsappUrl: "https://wa.me/6283894942821",
   channelUrl: "https://whatsapp.com/channel/0029VbEGc0C90x32wOkI2c36",
   adminDisplay: "0838-9494-2821",
-  siteUrl: "https://netlify.app"
+  siteUrl: "#beranda"
+ 
 };
